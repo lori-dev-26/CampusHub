@@ -1,0 +1,226 @@
+/* =========================================================
+   CAMPUSHUB - GLOBAL STYLES
+========================================================= */
+
+:root {
+  /* COLORS */
+  --text: #475467;
+  --text-h: #101828;
+  --text-muted: #667085;
+
+  --bg: #f5f6fa;
+  --surface: #ffffff;
+
+  --surface-soft: #f8f9fc;
+  --surface-hover: #f1f3f7;
+
+  --border: #e4e7ec;
+
+  --accent: #6d4bff;
+  --accent-hover: #5b3ee6;
+  --accent-bg: rgba(109, 75, 255, 0.09);
+
+  --danger: #dc3545;
+  --danger-bg: rgba(220, 53, 69, 0.08);
+
+  --social-bg: #f8f9fc;
+
+  /* SHADOWS */
+  --shadow:
+          0 10px 30px rgba(16, 24, 40, 0.055);
+
+  --card-shadow:
+          0 4px 18px rgba(16, 24, 40, 0.035);
+
+  /* TYPOGRAPHY */
+  --sans:
+          Inter,
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+
+  font-family: var(--sans);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color: var(--text);
+  background: var(--bg);
+
+  color-scheme: light;
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+
+html {
+  min-height: 100%;
+  background: var(--bg);
+}
+
+
+body {
+  margin: 0;
+
+  min-width: 320px;
+  min-height: 100vh;
+
+  background: var(--bg);
+  color: var(--text);
+
+  font-family: var(--sans);
+}
+
+
+#root {
+  min-height: 100vh;
+}
+
+
+/* =========================================================
+   TYPOGRAPHY
+========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-top: 0;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-h);
+}
+
+
+p {
+  color: var(--text);
+}
+
+
+strong {
+  color: var(--text-h);
+}
+
+
+small {
+  color: var(--text-muted);
+}
+
+
+a {
+  color: inherit;
+}
+
+
+/* =========================================================
+   FORM ELEMENTS
+========================================================= */
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+
+button {
+  -webkit-font-smoothing: antialiased;
+}
+
+
+input,
+select,
+textarea {
+  color: var(--text-h);
+}
+
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+
+/* =========================================================
+   FOCUS
+========================================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--accent-bg);
+  outline-offset: 2px;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+table {
+  width: 100%;
+  border-spacing: 0;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+
+::-webkit-scrollbar-thumb {
+  background: #d0d5dd;
+  border-radius: 20px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+  background: #98a2b3;
+}
+
+
+/* =========================================================
+   SELECTION
+========================================================= */
+
+::selection {
+  background: rgba(109, 75, 255, 0.18);
+  color: var(--text-h);
+}
